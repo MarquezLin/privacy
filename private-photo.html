@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>私藏相簿 隱私政策與支援</title>
+<style>
+  body { font-family: -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; line-height: 1.75; color: #1d1830; background: #f5f3fa; }
+  h1 { font-size: 1.6em; margin-bottom: 4px; }
+  h2 { font-size: 1.15em; margin-top: 28px; }
+  .date { color: #5f5878; font-size: .9em; }
+  .box { background: #eee9fb; border-radius: 12px; padding: 12px 18px; }
+  a { color: #6a4bc4; }
+</style>
+</head>
+<body>
+<p><a href="private-photo-en.html">English</a></p>
+<h1>私藏相簿 隱私政策</h1>
+<p class="date">生效日期：2026 年 12 月 17 日</p>
+
+<div class="box">
+  <p><strong>簡單說：</strong>私藏相簿完全不連網路，不收集、不上傳、不分享任何資料。你放進來的照片都加密後只存在你自己的裝置上。</p>
+</div>
+
+<h2>我們不收集任何資料</h2>
+<ul>
+  <li>App 沒有任何網路功能，也沒有伺服器。</li>
+  <li>不需要註冊或登入帳號。</li>
+  <li>不收集姓名、電子郵件、電話、位置、裝置識別碼、廣告識別碼或使用紀錄。</li>
+  <li>沒有廣告，也沒有任何第三方分析、當機回報或追蹤工具。</li>
+</ul>
+
+<h2>照片如何保護</h2>
+<ul>
+  <li>每張照片都用 AES-256-GCM 加密後才存到裝置上。加密金鑰由你的專屬密碼（經 PBKDF2-SHA256 運算 60 萬次）和一組只存在這台裝置 Keychain 裡的隨機秘密一起產生。</li>
+  <li>沒有專屬密碼，任何人都無法看到照片，包括開發者與 Apple。</li>
+  <li>App 不支援 Face ID／Touch ID，只能用你設定的專屬密碼打開。</li>
+  <li>專屬密碼無法找回或重設。忘記密碼，照片就無法解開。</li>
+</ul>
+
+<h2>相機與照片權限</h2>
+<ul>
+  <li><strong>照片：</strong>用來讓你挑選要放進私藏相簿的照片。如果你開啟「加入後從照片刪除原圖」，App 會在你加入後請 iOS 刪除原圖，iOS 會先跳出確認視窗。App 不會讀取你沒有挑選的照片。</li>
+  <li><strong>相機：</strong>用來直接拍照存進私藏相簿，拍的照片不會存進系統「照片」App。</li>
+  <li>處理過程中產生的暫存檔會在處理完立即刪除。你可以隨時在 iPhone 的「設定」關閉這些權限。</li>
+</ul>
+
+<h2>備份</h2>
+<ul>
+  <li><strong>加密匯出：</strong>你可以在 App 裡匯出加密備份檔（全部、單一相簿或單張照片），傳到哪裡（檔案 App、AirDrop、電腦）完全由你決定。備份檔整個加密，需要你匯出時設定的備份密碼才能在私藏相簿裡打開。</li>
+  <li><strong>裝置備份：</strong>iCloud 或電腦備份整台裝置時，可能包含加密後的照片檔，但解開所需的裝置秘密不會跟著備份，所以無法用這份備份在其他裝置上打開。換手機請使用加密匯出。</li>
+</ul>
+
+<h2>刪除資料</h2>
+<p>你可以在 App 的「設定 → 清除所有照片與密碼」刪除所有內容，或直接刪除 App（照片會一起刪除）。我們沒有保存任何副本。</p>
+
+<h2>兒童隱私</h2>
+<p>本 App 不收集任何人的個人資料，包括兒童。</p>
+
+<h2>政策更新</h2>
+<p>如果這份政策有變更，我們會更新本頁並修改上方的生效日期。</p>
+
+<h2 id="support">支援與聯絡</h2>
+<p>使用上有任何問題或建議，歡迎來信：<a href="mailto:iverson3ya516@gmail.com">iverson3ya516@gmail.com</a></p>
+<p><strong>常見問題</strong></p>
+<ul>
+  <li><strong>忘記專屬密碼怎麼辦？</strong>密碼無法找回。如果有之前匯出的備份檔，而且記得當時的備份密碼，可以清除後從備份匯入。</li>
+  <li><strong>怎麼換到新手機？</strong>在舊手機「設定 → 加密匯出」，把備份檔傳到新手機，在新手機的私藏相簿選「從備份匯入」。</li>
+  <li><strong>刪除 App 照片會不見嗎？</strong>會，而且無法救回。刪除前請先加密匯出。</li>
+  <li><strong>從「照片」刪除的原圖去哪了？</strong>iOS 會先放在「最近刪除」約 30 天，想立即清除請到「照片 → 最近刪除」手動刪除。</li>
+</ul>
+</body>
+</html>
